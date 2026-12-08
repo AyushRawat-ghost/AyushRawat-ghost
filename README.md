@@ -268,9 +268,9 @@ ask_me_about  : Cloud Automation, Production FastAPI, RAG Pipelines, and Quick-C
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AyushRawat-ghost&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" height="175" alt="GitHub Stats"/>
+<img src="https://github-readme-stats-fast.vercel.app/api?username=AyushRawat-ghost&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" height="175" alt="GitHub Stats"/>
 &nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyushRawat-ghost&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="175" alt="Top Languages"/>
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=AyushRawat-ghost&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="175" alt="Top Languages"/>
 
 <br/><br/>
 
@@ -284,7 +284,7 @@ ask_me_about  : Cloud Automation, Production FastAPI, RAG Pipelines, and Quick-C
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AyushRawat-ghost&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Profile Details & Contribution Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AyushRawat-ghost&theme=tokyonight)](https://github.com/AyushRawat-ghost)
 
 </div>
 
@@ -294,13 +294,13 @@ ask_me_about  : Cloud Automation, Production FastAPI, RAG Pipelines, and Quick-C
 
 <div align="center">
 
-[![Data-Science-And-Engineering](https://github-readme-stats.vercel.app/api/pin/?username=AyushRawat-ghost&repo=Data-Science-And-Engineering&theme=tokyonight&hide_border=true)](https://github.com/AyushRawat-ghost/Data-Science-And-Engineering)
+[![Data-Science-And-Engineering](https://github-readme-stats-fast.vercel.app/api/pin/?username=AyushRawat-ghost&repo=Data-Science-And-Engineering&theme=tokyonight&hide_border=true)](https://github.com/AyushRawat-ghost/Data-Science-And-Engineering)
 &nbsp;&nbsp;
-[![BlockChain-Project](https://github-readme-stats.vercel.app/api/pin/?username=AyushRawat-ghost&repo=BlockChain-Project&theme=tokyonight&hide_border=true)](https://github.com/AyushRawat-ghost/BlockChain-Project)
+[![BlockChain-Project](https://github-readme-stats-fast.vercel.app/api/pin/?username=AyushRawat-ghost&repo=BlockChain-Project&theme=tokyonight&hide_border=true)](https://github.com/AyushRawat-ghost/BlockChain-Project)
 
-[![Cuda-App](https://github-readme-stats.vercel.app/api/pin/?username=AyushRawat-ghost&repo=Cuda-App&theme=tokyonight&hide_border=true)](https://github.com/AyushRawat-ghost/Cuda-App)
+[![Cuda-App](https://github-readme-stats-fast.vercel.app/api/pin/?username=AyushRawat-ghost&repo=Cuda-App&theme=tokyonight&hide_border=true)](https://github.com/AyushRawat-ghost/Cuda-App)
 &nbsp;&nbsp;
-[![Quantum-Computing](https://github-readme-stats.vercel.app/api/pin/?username=AyushRawat-ghost&repo=Quntum-Computing&theme=tokyonight&hide_border=true)](https://github.com/AyushRawat-ghost/Quntum-Computing)
+[![Quantum-Computing](https://github-readme-stats-fast.vercel.app/api/pin/?username=AyushRawat-ghost&repo=Quntum-Computing&theme=tokyonight&hide_border=true)](https://github.com/AyushRawat-ghost/Quntum-Computing)
 
 </div>
 
@@ -326,7 +326,7 @@ ask_me_about  : Cloud Automation, Production FastAPI, RAG Pipelines, and Quick-C
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=AyushRawat-ghost&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies"/>
+<img src="https://github-trophies.vercel.app/?username=AyushRawat-ghost&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies"/>
 
 </div>
 
