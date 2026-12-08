@@ -1,11 +1,15 @@
 <div align="center">
 
-<!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Ayush%20Rawat&fontSize=75&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Data%20%26%20AI%20Automation%20Engineer%20%7C%20AI%20Platform%20Engineer%20%7C%20Cloud%20Architect&descAlignY=58&descSize=20" width="100%" alt="Ayush Rawat Header Banner"/>
+<!-- Header Banner (demolab.com - reliable, no Vercel rate-limit) -->
+<a href="https://ayush-rawat-portfolios.netlify.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=44&duration=1&pause=999999&color=00D9FF&center=true&vCenter=true&width=780&height=70&lines=Ayush+Rawat" alt="Ayush Rawat" />
+</a>
+
+<br/>
 
 <!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=780&lines=Data+%26+AI+Automation+Engineer+%40+Earthen+Story+%F0%9F%8C%B1;AI+Platform+Engineer+%40+Suresh+Dani+Org+%F0%9F%A4%96;Architecting+Cloud-Native+Analytics+%26+Job+Runners+%F0%9F%9A%80;Building+Production+RAG+%26+Multi-Agent+Workflows+%F0%9F%A7%A0;Specializing+in+GCP+%7C+FastAPI+%7C+Gemini+API+%7C+PySpark+%F0%9F%92%BB;Open+to+AI+Automation+%7C+Data+Engineering+%7C+AI%2FML+Roles+%F0%9F%93%A2" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A9FEF7&center=true&vCenter=true&random=false&width=780&lines=Data+%26+AI+Automation+Engineer+%40+Earthen+Story+%F0%9F%8C%B1;AI+Platform+Engineer+%40+Suresh+Dani+Org+%F0%9F%A4%96;Architecting+Cloud-Native+Analytics+%26+Job+Runners+%F0%9F%9A%80;Building+Production+RAG+%26+Multi-Agent+Workflows+%F0%9F%A7%A0;Specializing+in+GCP+%7C+FastAPI+%7C+Gemini+API+%7C+PySpark+%F0%9F%92%BB;Open+to+AI+Automation+%7C+Data+Engineering+%7C+AI%2FML+Roles+%F0%9F%93%A2" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -343,8 +347,6 @@ ask_me_about  : Cloud Automation, Production FastAPI, RAG Pipelines, and Quick-C
 ---
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="Footer Wave"/>
 
 *"Code is poetry written for machines, but read by humans."*
 
