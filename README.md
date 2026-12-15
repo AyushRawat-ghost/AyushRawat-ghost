@@ -361,4 +361,3 @@ ask_me_about  : Cloud Automation, Lakehouse Architecture, Production FastAPI, an
 **📩 [ayush6342ily@gmail.com](mailto:ayush6342ily@gmail.com) · [Portfolio Website](https://ayush-rawat-portfolios.netlify.app/) · [LinkedIn Profile](https://linkedin.com/in/Ayush-Ayu-Rawat)**
 
 </div>
-Commit Metro · every line is a language, every stop a project · made with GitSkins
