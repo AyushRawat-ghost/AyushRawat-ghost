@@ -217,55 +217,183 @@ ask_me_about  : Cloud Automation, Lakehouse Architecture, Production FastAPI, an
 * **Computer Graphics** — Verification ID: `NPTEL24CS82S341900376` (NPTEL / IIT)
 
 ---
+<div align="center">
 
-## 💻 Tech Stack & Architecture Deep-Dive
+<!-- Header Banner (demolab.com - reliable, no Vercel rate-limit) -->
+<a href="https://ayush-rawat-portfolios.netlify.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=44&duration=1&pause=999999&color=00D9FF&center=true&vCenter=true&width=780&height=70&lines=Ayush+Rawat" alt="Ayush Rawat" />
+</a>
 
+<br/>
 
+<!-- Typing Animation -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A9FEF7&center=true&vCenter=true&random=false&width=780&lines=Data+%26+AI+Automation+Engineer+%40+Earthen+Story+%F0%9F%8C%B1;AI+Platform+Engineer+%40+Suresh+Dani+Org+%F0%9F%A4%96;Architecting+Cloud-Native+Analytics+%26+Job+Runners+%F0%9F%9A%80;Building+Production+RAG+%26+Multi-Agent+Workflows+%F0%9F%A7%A0;Specializing+in+GCP+%7C+FastAPI+%7C+Gemini+API+%7C+PySpark+%F0%9F%92%BB;Open+to+AI+Automation+%7C+Data+Engineering+%7C+AI%2FML+Roles+%F0%9F%93%A2" alt="Typing SVG" />
+</a>
 
+<br/><br/>
 
+<!-- Social & Contact Badges -->
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=Google-chrome&logoColor=white)](https://ayush-rawat-portfolios.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Ayush-Ayu-Rawat)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayush6342ily@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AyushRawat-ghost)
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/ayush6342)
+[![X](https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/WHITEDE50987747)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/ayu_rawat_6342)
+[![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=for-the-badge&logo=Reddit&logoColor=white)](https://reddit.com/user/Lanky_Science3174)
 
-**☁️ Cloud, DevOps & Containers**
+<br/>
 
-**🤖 AI, LLMs & Parallel Computing**
+[![Profile Views](https://komarev.com/ghpvc/?username=AyushRawat-ghost&color=00d9ff&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/AyushRawat-ghost)
 
-**🏗️ Data Engineering & Distributed Lakehouse**
+</div>
 
-**🗣️ Languages & Databases**
+## 💻 Tech Stack & Tooling
 
-**📊 BI, Frontend & Creative**
+<div align="center">
 
-| Domain | Core Technologies | How I Use Them in Production |
-| --- | --- | --- |
-| **Cloud & Job Orchestration** | `GCP Cloud Run` · `Cloud Run Jobs` · `Cloud Build` · `GCP ADC` · `GCS` · `Docker` | Containerized microservices (`asia-south1`), server-to-server job triggers via Application Default Credentials, automated CI/CD builds, and RBAC/OAuth 2.0 security. |
-| **Lakehouse & Streaming ETL** | `PySpark` · `Databricks` · `Delta Lake` · `Apache Kafka` · `MinIO S3` · `dbt` · `DuckDB` · `Airflow` | Medallion (Bronze/Silver/Gold) pipelines, ACID table merges, quarantine routing for malformed records, Auto Loader ingestion, and analytical warehouse modeling. |
-| **AI, RAG & Agent Workflows** | `Gemini API` · `LangChain` · `FastMCP` · `MongoDB Atlas Vector Search` · `Pydantic` | Multi-key API rotation & rate-limit failover, semantic chunking/vector retrieval, MCP tool orchestration, and strict schema validation guardrails. |
-| **APIs, Scraping & Databases** | `FastAPI` · `Go (Fiber)` · `Playwright` · `BigQuery` · `PostgreSQL` · `MS SQL Server` · `Redis` | Async REST backends, headless browser automation for quick-commerce SKUs, Star Schema warehousing, and in-memory query caching. |
-| **ML, Deep Learning & Compute** | `PyTorch` · `ViT` · `Wav2Vec2` · `TensorFlow/Keras` · `AMD ROCm` · `NVIDIA CUDA` · `C++` | Multimodal audio-visual fusion inference, stacked LSTM forecasting, GPU kernel parallelism, and Unsloth LLM fine-tuning. |
+**☁️ Cloud, DevOps & Containers**  
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Cloud Run](https://img.shields.io/badge/Cloud_Run-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Cloud Build](https://img.shields.io/badge/Cloud_Build-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+**🤖 AI, LLMs & Parallel Computing**  
+![Google Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=google-gemini&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![AMD ROCm](https://img.shields.io/badge/AMD_ROCm-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
+![CUDA](https://img.shields.io/badge/NVIDIA_CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+
+**🏗️ Data Engineering & Distributed Systems**  
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white)
+![BigQuery](https://img.shields.io/badge/Google_BigQuery-669DF6?style=for-the-badge&logo=google-bigquery&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+
+**🗣️ Languages & Databases**  
+![Python](https://img.shields.io/badge/Python_3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB_Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Microsoft SQL Server](https://img.shields.io/badge/MS_SQL_Server-CC292B?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+**📊 BI, Frontend & Creative**  
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![React](https://img.shields.io/badge/React_18-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+</div>
 
 ---
 
-## 📊 GitHub Analytics & Activity
+## 📊 GitHub Analytics
 
+<div align="center">
 
+<img src="https://github-readme-stats-fast.vercel.app/api?username=AyushRawat-ghost&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" height="175" alt="GitHub Stats"/>
+&nbsp;&nbsp;
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=AyushRawat-ghost&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="175" alt="Top Languages"/>
 
+<br/><br/>
 
+[![GitHub Streak](https://streak-stats.demolab.com?user=AyushRawat-ghost&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
+</div>
 
+---
 
+## 📈 Contribution Activity
 
+<div align="center">
+
+[![Profile Details & Contribution Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AyushRawat-ghost&theme=tokyonight)](https://github.com/AyushRawat-ghost)
+
+</div>
+
+---
+
+## 📌 Featured Repositories
+
+<div align="center">
+
+[![Data-Science-And-Engineering](https://github-readme-stats-fast.vercel.app/api/pin/?username=AyushRawat-ghost&repo=Data-Science-And-Engineering&theme=tokyonight&hide_border=true)](https://github.com/AyushRawat-ghost/Data-Science-And-Engineering)
+&nbsp;&nbsp;
+[![BlockChain-Project](https://github-readme-stats-fast.vercel.app/api/pin/?username=AyushRawat-ghost&repo=BlockChain-Project&theme=tokyonight&hide_border=true)](https://github.com/AyushRawat-ghost/BlockChain-Project)
+
+[![Cuda-App](https://github-readme-stats-fast.vercel.app/api/pin/?username=AyushRawat-ghost&repo=Cuda-App&theme=tokyonight&hide_border=true)](https://github.com/AyushRawat-ghost/Cuda-App)
+&nbsp;&nbsp;
+[![Quantum-Computing](https://github-readme-stats-fast.vercel.app/api/pin/?username=AyushRawat-ghost&repo=Quntum-Computing&theme=tokyonight&hide_border=true)](https://github.com/AyushRawat-ghost/Quntum-Computing)
+
+</div>
+
+---
+
+## 📊 Profile Summary
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AyushRawat-ghost&theme=tokyonight" height="155" alt="Repos per Language"/>
+&nbsp;
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AyushRawat-ghost&theme=tokyonight" height="155" alt="Most Commit Language"/>
+&nbsp;
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AyushRawat-ghost&theme=tokyonight" height="155" alt="Profile Summary Stats"/>
+&nbsp;
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AyushRawat-ghost&theme=tokyonight&utcOffset=5.5" height="155" alt="Productive Time"/>
+
+</div>
 
 ---
 
 ## 🏆 GitHub Badges & Achievements
 
+<div align="center">
+
+<img src="https://github-trophies.vercel.app/?username=AyushRawat-ghost&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies"/>
+
+</div>
+
 ---
 
 ## ✍️ Dev Quote of the Day
 
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote of the Day"/>
+
+</div>
+
 ---
+
+<div align="center">
 
 *"Code is poetry written for machines, but read by humans."*
 
-**📩 [ayush6342ily@gmail.com](https://www.google.com/search?q=mailto%3Aayush6342ily%40gmail.com) · [Portfolio Website](https://ayush-rawat-portfolios.netlify.app/) · [LinkedIn Profile**](https://linkedin.com/in/Ayush-Ayu-Rawat)
+<br/>
 
+**📩 [ayush6342ily@gmail.com](mailto:ayush6342ily@gmail.com) · [Portfolio Website](https://ayush-rawat-portfolios.netlify.app/) · [LinkedIn Profile](https://linkedin.com/in/Ayush-Ayu-Rawat)**
+
+</div>
 Commit Metro · every line is a language, every stop a project · made with GitSkins
