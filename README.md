@@ -123,10 +123,6 @@ ask_me_about  : Cloud Automation, Lakehouse Architecture, Production FastAPI, an
 
 ---
 
-## 📌 Featured Repositories
-
----
-
 ## 🚀 Featured Engineering Projects
 
 ### 1. Crypto L2 Order Book Data Engineering & ML Lakehouse
@@ -217,37 +213,6 @@ ask_me_about  : Cloud Automation, Lakehouse Architecture, Production FastAPI, an
 * **Computer Graphics** — Verification ID: `NPTEL24CS82S341900376` (NPTEL / IIT)
 
 ---
-<div align="center">
-
-<!-- Header Banner (demolab.com - reliable, no Vercel rate-limit) -->
-<a href="https://ayush-rawat-portfolios.netlify.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=44&duration=1&pause=999999&color=00D9FF&center=true&vCenter=true&width=780&height=70&lines=Ayush+Rawat" alt="Ayush Rawat" />
-</a>
-
-<br/>
-
-<!-- Typing Animation -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A9FEF7&center=true&vCenter=true&random=false&width=780&lines=Data+%26+AI+Automation+Engineer+%40+Earthen+Story+%F0%9F%8C%B1;AI+Platform+Engineer+%40+Suresh+Dani+Org+%F0%9F%A4%96;Architecting+Cloud-Native+Analytics+%26+Job+Runners+%F0%9F%9A%80;Building+Production+RAG+%26+Multi-Agent+Workflows+%F0%9F%A7%A0;Specializing+in+GCP+%7C+FastAPI+%7C+Gemini+API+%7C+PySpark+%F0%9F%92%BB;Open+to+AI+Automation+%7C+Data+Engineering+%7C+AI%2FML+Roles+%F0%9F%93%A2" alt="Typing SVG" />
-</a>
-
-<br/><br/>
-
-<!-- Social & Contact Badges -->
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=Google-chrome&logoColor=white)](https://ayush-rawat-portfolios.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Ayush-Ayu-Rawat)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayush6342ily@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AyushRawat-ghost)
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/ayush6342)
-[![X](https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/WHITEDE50987747)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/ayu_rawat_6342)
-[![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=for-the-badge&logo=Reddit&logoColor=white)](https://reddit.com/user/Lanky_Science3174)
-
-<br/>
-
-[![Profile Views](https://komarev.com/ghpvc/?username=AyushRawat-ghost&color=00d9ff&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/AyushRawat-ghost)
-
-</div>
 
 ## 💻 Tech Stack & Tooling
 
